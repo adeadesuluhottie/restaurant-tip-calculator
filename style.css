@@ -1,3 +1,7 @@
+h1 {
+  color: #581845;
+}
+
 body {
   font-family: Georgia, "Times New Roman", serif;
   background-color: #FCE4EC;
@@ -13,9 +17,6 @@ main {
   border-radius: 12px;
 }
 
-h1 {
-  color: #581845;
-}
 
 button {padding:8px 16px; border: 2px solid #581845; border-radius: 3px;
      background: #3B0718; color:#ffffff; font: inherit;}
@@ -27,3 +28,9 @@ textarea:focus-visible {
   outline: 3px solid #1f2933;
   outline-offset: 3px;
 }
+
+@media (max-width: 768px) {
+  main {
+    display: flex;
+    flex-wrap: wrap;
+  }
