@@ -1,36 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="./style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pen</title>
+  </head>
 
-body {
-  font-family: Georgia, "Times New Roman", serif;
-  background-color: #FCE4EC;
-  color: #3B0718;
-  padding: 30px;
-}
+  <body>
+    <main>
+      <h1>Restaurant Tip Calculator</h1>
+      <p>Compare three tip options for your restaurant bill.</p>
 
-main {
-  max-width: 600px;
-  margin: auto;
-  background-color: #ffffff;
-  padding: 25px;
-  border-radius: 12px;
-}
+      <label for="bill-amount">Enter your bill amount ($)</label>
+      <input type="text" id="bill-amount">
 
+ 
+      <button id="calculate">Calculate Tips</button>
 
-button {padding:3px 10px; border: 1px solid #581845; border-radius: 3px;
-     background: #3B0718; color:#ffffff; font: inherit;}
+      <p id="message"></p>
+<div class="tip-options">
+      <h2>Your Tip Options</h2>
+      <ul id="results"></ul>
+  </div>
+    </main>
 
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-  outline: 3px solid #1f2933;
-  outline-offset: 0px;
-}
-.tip-options {
-  display: block;
-  margin-top: 20px;
-}
-@media (max-width: 768px) {
-  main {
-    padding: 15px;
-  }
-}
+    <script src="./script.js"></script>
+  </body>
+</html>
