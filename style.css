@@ -1,6 +1,3 @@
-h1 {
-  color: #581845;
-}
 
 body {
   font-family: Georgia, "Times New Roman", serif;
@@ -12,13 +9,13 @@ body {
 main {
   max-width: 600px;
   margin: auto;
-  background-color: white;
+  background-color: #ffffff;
   padding: 25px;
   border-radius: 12px;
 }
 
 
-button {padding:8px 16px; border: 2px solid #581845; border-radius: 3px;
+button {padding:3px 10px; border: 1px solid #581845; border-radius: 3px;
      background: #3B0718; color:#ffffff; font: inherit;}
 
 a:focus-visible,
@@ -26,11 +23,16 @@ button:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
   outline: 3px solid #1f2933;
-  outline-offset: 3px;
+  outline-offset: 0px;
 }
-
+.tip-options {
+  display: block;
+  margin-top: 20px;
+}
 @media (max-width: 768px) {
   main {
-    display: flex;
-    flex-wrap: wrap;
+    padding: 15px;
   }
+}
+
+
