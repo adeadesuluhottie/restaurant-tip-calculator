@@ -19,7 +19,10 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 
 ```
 
-"15% tip: $15.00 | Total: $115.0018% tip: $18.00 | Total: $118.0020% tip: $20.00 | Total: $120.00"
+15% tip: $8.25 | Total: $63.25
+18% tip: $9.90 | Total: $64.90
+20% tip: $11.00 | Total: $66.00
+
 ```
 
 ## How I built it
