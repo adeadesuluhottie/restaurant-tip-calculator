@@ -4,7 +4,7 @@ A tool that helps users calculate and compare three restaurant tip options based
 
 ## The problem
 
-Calculating tips manually can be inconvenient. This calculator allows users to compare different tip percentages and see how much their total bill would be.
+Calculating tips by manually can be inconvenient, right?  Well there is a solution to that. This calculator allows users to compare different tip percentages and see how much their total bill would be.
 
 ## How to run it
 
